@@ -1,0 +1,32 @@
+{
+  "name": "colyseus-state-handler",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx watch src/index.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@colyseus/schema": "^3.0.60",
+    "@colyseus/tools": "^0.16.13",
+    "@react-three/drei": "^10.7.6",
+    "@react-three/fiber": "^9.3.0",
+    "@react-three/rapier": "^2.1.0",
+    "@types/three": "^0.180.0",
+    "colyseus": "^0.16.4",
+    "express": "^5.1.0",
+    "serve-index": "^1.9.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/serve-index": "^1.9.4",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

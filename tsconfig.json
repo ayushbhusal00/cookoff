@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",              // or "NodeNext" if you’re using ESM
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+
+    // 🚨 These 3 are critical
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "useDefineForClassFields": false
+  }
+}
